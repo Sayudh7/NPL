@@ -1,0 +1,29 @@
+{
+  "source": "cricsheet_npl",
+  "zip_path": "C:\\Users\\msdsa\\C programming codes\\NPL\\data\\raw\\npl_json.zip",
+  "started_at": "2026-12-22T15:58:02.303262+00:00",
+  "records_processed": 94,
+  "records_imported": 0,
+  "records_skipped": 94,
+  "deliveries_imported": 0,
+  "wickets_imported": 0,
+  "validation_errors": [],
+  "season_summary": {
+    "NPL 2024": {
+      "imported": 0,
+      "skipped": 32,
+      "deliveries": 0
+    },
+    "NPL 2025": {
+      "imported": 0,
+      "skipped": 32,
+      "deliveries": 0
+    },
+    "NPL 2026": {
+      "imported": 0,
+      "skipped": 30,
+      "deliveries": 0
+    }
+  },
+  "completed_at": "2026-12-22T15:58:02.394847+00:00"
+}
