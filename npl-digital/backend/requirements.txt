@@ -1,0 +1,22 @@
+# Web framework & ASGI server
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# Database ORM, PostgreSQL driver & migrations
+SQLAlchemy>=2.0.36,<3.0.0
+psycopg[binary]>=3.2.3,<4.0.0
+alembic>=1.14.0,<2.0.0
+
+# Validation & settings
+pydantic>=2.10.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+email-validator>=2.2.0,<3.0.0
+
+# Authentication & password hashing
+PyJWT>=2.10.0,<3.0.0
+pwdlib[argon2]>=0.2.1,<1.0.0
+
+# Testing & code quality
+pytest>=8.3.0,<9.0.0
+httpx>=0.28.0,<1.0.0
+ruff>=0.8.0,<1.0.0
